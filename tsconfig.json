@@ -3,11 +3,11 @@
   "compilerOptions": {
     // File Layout
     "rootDir": "./src",
-    "outDir": "./dist",
+    "outFile": "./dist/bundle.js",
 
     // Environment Settings
-    "module": "nodenext",
-    "target": "es2022",
+    "module": "amd",
+    "target": "es6",
     // "types": [],
 
     // JavaScript Support (From Tutorial)
@@ -15,8 +15,8 @@
 
     // Other Outputs
     "sourceMap": true,
-    "declaration": true,
-    "declarationMap": true,
+    "declaration": false,
+    "declarationMap": false,
     "noEmitOnError": true, // From Tutorial
 
     // Interop Constraints (From Tutorial)
@@ -30,10 +30,11 @@
     // Recommended Options
     "strict": true,
     // "jsx": "react-jsx",
-    "verbatimModuleSyntax": true,
+    "verbatimModuleSyntax": false,
     "experimentalDecorators": true,
-    "isolatedModules": true,
-    "moduleDetection": "force",
+    "isolatedModules": false,
+    "moduleDetection": "legacy",
     "skipLibCheck": true
-  }
+  },
+  "include": ["src/**/*"]
 }
